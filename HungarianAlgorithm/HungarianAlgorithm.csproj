@@ -17,7 +17,7 @@
 	    <PackageTags>Algorithm, Hungarian</PackageTags>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 	    <PackageReleaseNotes>
-			- Changed to Trusted publishing for NuGet
+			- Updated test project NuGets and .NET 11
 		</PackageReleaseNotes>
 		<PackageLicenseFile>LICENSE</PackageLicenseFile>
 		<PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
